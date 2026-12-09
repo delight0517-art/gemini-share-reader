@@ -1,21 +1,14 @@
 # gemini-share-reader
 
-Headless text-only reader plugin & skill for JS-rendered web pages and Gemini share links (`share.gemini.google` / `gemini.google.com/share`).
-
-Extracts pure rendered text without opening a visible browser window or taking screenshots.
+Read rendered text from Gemini share links and other pages in an existing Aside browser session on macOS.
 
 ## Install
 
 ```bash
-git clone https://github.com/delight0517-art/gemini-share-reader \
-  ~/.gemini/config/plugins/gemini-share-reader
+git clone https://github.com/delight0517-art/gemini-share-reader   ~/.gemini/config/plugins/gemini-share-reader
 ```
 
-Make sure Playwright Chromium is installed:
-
-```bash
-playwright install chromium
-```
+Use an existing Aside session with its local DevTools connection enabled. Install [Aside CDP Bridge](https://github.com/delight0517/aside-cdp-bridge), then set `ASIDE_CDP_BRIDGE` if its checkout lives outside `~/appDev/aside-cdp-bridge`. The default address is `http://127.0.0.1:9222`. Set `ASIDE_CDP_URL` if Aside uses a different local port.
 
 ## Usage
 

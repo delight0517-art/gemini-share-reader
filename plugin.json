@@ -1,8 +1,8 @@
 {
   "name": "gemini-share-reader",
   "displayName": "Gemini Share Reader",
-  "version": "1.0.0",
-  "description": "Read JS-rendered Gemini share links (share.gemini.google / gemini.google.com/share) headlessly using Playwright and extract full text, code blocks, and architecture diagrams.",
+  "version": "1.0.1",
+  "description": "Read JS-rendered Gemini share links (share.gemini.google / gemini.google.com/share) in the existing Aside browser and extract rendered text.",
   "suggestedPrompts": [
     "Read this Gemini share link: https://share.gemini.google/...",
     "Summarize the architecture in this Gemini share URL",
